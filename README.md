@@ -1,16 +1,14 @@
-## Hi there 👋
+# Hey there, I'm SamoaHarris 🎨
 
-<!--
-**SamoaHarris/SamoaHarris** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Graphics programmer. There is no place like ~.
 
-Here are some ideas to get you started:
+> Full-stack engineer | C++ & Python. Playing with databases. Portuguese, Swedish & a bit of Latvian. ✨ 🚀
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**What do you do?**
+I'm a graphics programmer. Ctrl+C, Ctrl+V enthusiast. Based in Cape Town South Africa.
+
+**What do you do outside of code?**
+Enjoys gardening. Weekends are for side projects and long walks.
+
+**What do you work with?**
+SQL & PostgreSQL, Java, Kotlin, Elixir, Go & PostgreSQL, Julia, TypeScript & React.
